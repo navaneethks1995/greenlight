@@ -8,7 +8,7 @@ createdb:
 	docker exec -it postgres17 createdb --username=root --owner=root greenlight
 
 dropdb:
-	docker exec -it postgres17 dropdb simple_bank
+	docker exec -it postgres17 dropdb greenlight
 
 migrateup:
 	migrate -path ./migrations -database "postgresql://root:secret@localhost:5432/greenlight?sslmode=disable" -verbose up
